@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Env file (jangan sampai ke GitHub)
+.env
+
+# Logs
+logs/
+*.log
+
+# Uploads folder (opsional, kalau mau di GitHub)
+uploads/node_modules/
+.env
+uploads/
